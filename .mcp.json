@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "cliplens": {
+      "command": "uv",
+      "args": ["run", "--quiet", "--project", "${CLAUDE_PLUGIN_ROOT}/engine", "cliplens-engine"],
+      "env": {
+        "CLIPLENS_MAX_MINUTES": "30",
+        "CLIPLENS_WHISPER_MODEL": "small",
+        "CLIPLENS_COOKIES_FROM_BROWSER": ""
+      }
+    }
+  }
+}

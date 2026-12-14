@@ -1,0 +1,11 @@
+{
+  "name": "cliplens",
+  "displayName": "ClipLens",
+  "version": "1.0.0",
+  "description": "Turn YouTube, TikTok and Instagram video links into verified transcripts, contextual summaries, growth-marketing analysis, exact timestamped quotes to cite, and optional Hook, Body and CTA options for your next blog post, ad or video. Runs on your computer.",
+  "author": { "name": "Sprouts Ventures", "url": "https://sprouts.fyi" },
+  "homepage": "https://github.com/sproutsfyi/cliplens",
+  "repository": "https://github.com/sproutsfyi/cliplens",
+  "license": "MIT",
+  "keywords": ["video summary", "youtube transcript", "tiktok transcript", "instagram reels", "growth marketing", "content repurposing", "hooks", "quotes", "citations", "claude skill", "mcp"]
+}

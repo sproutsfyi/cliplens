@@ -1,0 +1,14 @@
+{
+  "name": "sprouts",
+  "description": "Claude skills for growth marketing teams by Sprouts Ventures (sprouts.fyi).",
+  "owner": { "name": "Sprouts Ventures", "url": "https://sprouts.fyi" },
+  "plugins": [
+    {
+      "name": "cliplens",
+      "source": "./",
+      "description": "Video links to verified transcripts, growth analysis, citable quotes and Hook/Body/CTA options.",
+      "category": "marketing",
+      "tags": ["video", "transcripts", "growth-marketing", "content-repurposing", "quotes"]
+    }
+  ]
+}
