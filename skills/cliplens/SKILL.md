@@ -4,7 +4,7 @@ description: Turns YouTube, TikTok and Instagram video links into verified trans
 license: MIT
 metadata:
   version: "1.0.0"
-  author: Sprouts Ventures (sprouts.fyi)
+  author: Sprouts (sprouts.fyi)
   homepage: https://github.com/sproutsfyi/cliplens
 ---
 
@@ -66,7 +66,7 @@ and say which you used.
 
 ### 2. Get the transcript
 
-Everything runs on the user's computer. Nothing is sent to Sprouts Ventures.
+Everything runs on the user's computer. Nothing is sent to Sprouts.
 Read `references/transcripts.md` for details. Try in this order:
 
 1. **ClipLens engine (local MCP server from the plugin).** If a tool named

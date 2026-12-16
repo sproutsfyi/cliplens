@@ -59,7 +59,7 @@ async def cliplens_get_transcript(
 ) -> dict:
     """Get a timestamped transcript and metadata for ONE public YouTube, TikTok or Instagram
     video, on this computer: creator captions, then platform captions, then local
-    speech-to-text. Nothing is sent to Sprouts Ventures. Results are cached for 7 days."""
+    speech-to-text. Nothing is sent to Sprouts. Results are cached for 7 days."""
     return await _run(core.fetch, url, lang or "", _cookies())
 
 

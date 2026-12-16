@@ -1,8 +1,8 @@
 # ClipLens (Claude skill)
 
-**Turn a YouTube, TikTok or Instagram link into analysis a growth team can use.** ClipLens is a free Claude skill by Sprouts Ventures. Paste a video link and it gets an accurate, timestamped transcript, then gives you a contextual summary, a beat map, growth-marketing insights, a claims ledger, a bank of exact quotes you can cite in a blog post, and, if you want, Hook, Body and CTA options for the content you plan to make next.
+**Turn a YouTube, TikTok or Instagram link into analysis a growth team can use.** ClipLens is a free Claude skill by Sprouts. Paste a video link and it gets an accurate, timestamped transcript, then gives you a contextual summary, a beat map, growth-marketing insights, a claims ledger, a bank of exact quotes you can cite in a blog post, and, if you want, Hook, Body and CTA options for the content you plan to make next.
 
-Everything runs on your own computer. Transcripts are made locally from the video's captions, or with speech-to-text when there are none. Nothing is sent to Sprouts Ventures, and there is no account, key or usage cap.
+Everything runs on your own computer. Transcripts are made locally from the video's captions, or with speech-to-text when there are none. Nothing is sent to Sprouts, and there is no account, key or usage cap.
 
 Claude cannot watch video, so ClipLens is built around getting the words right: it says where every transcript came from, and every quote it shows is checked word for word against the transcript.
 
@@ -87,4 +87,4 @@ python3 -m unittest discover -s tests -v
 
 Skill scripts use only the Python standard library (3.9+). The engine (`engine/`) needs Python 3.10+, `mcp`, `yt-dlp` and `faster-whisper`, which `uv` installs. Run it by hand with `uv run --project engine cliplens-engine --doctor`.
 
-MIT License · Sprouts Ventures · https://sprouts.fyi
+MIT License · Sprouts · https://sprouts.fyi

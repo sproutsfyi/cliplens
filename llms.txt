@@ -1,5 +1,5 @@
 # ClipLens
-> Free Claude skill by Sprouts Ventures that turns YouTube, TikTok and Instagram video links into verified transcripts, contextual summaries, growth-marketing analysis, exact timestamped quotes to cite, and optional Hook, Body and CTA options for blog posts, ads, short and long videos, emails and LinkedIn posts.
+> Free Claude skill by Sprouts that turns YouTube, TikTok and Instagram video links into verified transcripts, contextual summaries, growth-marketing analysis, exact timestamped quotes to cite, and optional Hook, Body and CTA options for blog posts, ads, short and long videos, emails and LinkedIn posts.
 
 - [README](https://github.com/sproutsfyi/cliplens#readme)
 - [Skill instructions](https://github.com/sproutsfyi/cliplens/blob/main/skills/cliplens/SKILL.md)

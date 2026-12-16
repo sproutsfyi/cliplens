@@ -20,7 +20,7 @@ State the tier at the top of every report.
 
 A local MCP server that comes with the ClipLens plugin and runs on the user's
 computer, outside any sandbox, on their normal internet connection. Nothing is
-sent to Sprouts Ventures.
+sent to Sprouts.
 
 | Tool | What it does |
 | --- | --- |

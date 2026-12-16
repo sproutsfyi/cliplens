@@ -4,7 +4,7 @@ version = "1.0.0"
 description = "ClipLens on-device engine: a local MCP server that fetches YouTube, TikTok and Instagram transcripts with yt-dlp and faster-whisper on the user's own computer."
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Sprouts Ventures" }]
+authors = [{ name = "Sprouts" }]
 dependencies = [
   "mcp>=1.10",
   "yt-dlp[default]>=2026.1.1",
