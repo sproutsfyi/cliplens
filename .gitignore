@@ -6,3 +6,20 @@ dist/
 engine/.venv/
 engine/*.egg-info/
 engine/uv.lock
+
+# Secrets: never commit these. Keep keys in a local .env file (ignored here)
+# or in your hosting platform's secret store. Commit .env.example with names only.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+credentials*.json
+service-account*.json
+*-sa-key.json
+.npmrc
+.pypirc
+.envrc

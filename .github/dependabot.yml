@@ -1,0 +1,11 @@
+version: 2
+# Weekly security and version updates. Dependabot opens a pull request for each one.
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /engine
+    schedule:
+      interval: weekly
