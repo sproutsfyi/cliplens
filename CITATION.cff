@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you reference this tool, please cite it as below."
+title: "ClipLens"
+abstract: "A Claude plugin that turns YouTube, TikTok and Instagram links into checked transcripts, exact timestamped quotes and growth-marketing analysis, on the user's own computer."
+type: software
+authors:
+  - name: "Sprouts"
+    website: "https://sprouts.fyi"
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+url: "https://sprouts.fyi/cliplens"
+repository-code: "https://github.com/sproutsfyi/cliplens"
+keywords:
+  - video transcript
+  - content marketing
+  - growth marketing
+  - Claude plugin
+  - MCP

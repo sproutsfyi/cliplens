@@ -1,0 +1,15 @@
+name: Suggest an analysis or output
+description: "A lens, content format or platform ClipLens should support"
+labels: [enhancement]
+body:
+  - type: textarea
+    id: q1
+    attributes:
+      label: "What you want to get from a video"
+      description: "For example: a podcast summary, a hook table for 10 videos."
+    validations:
+      required: true
+  - type: textarea
+    id: q2
+    attributes:
+      label: "What you do today instead"

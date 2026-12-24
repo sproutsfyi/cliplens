@@ -1,14 +1,58 @@
 {
   "name": "sprouts",
   "description": "Claude skills for growth marketing teams by Sprouts (sprouts.fyi).",
-  "owner": { "name": "Sprouts", "url": "https://sprouts.fyi" },
+  "owner": {
+    "name": "Sprouts",
+    "url": "https://sprouts.fyi"
+  },
   "plugins": [
+    {
+      "name": "unslop-growth-marketing",
+      "source": {
+        "source": "github",
+        "repo": "sproutsfyi/unslop-growth-marketing"
+      },
+      "description": "Find and fix AI slop in growth marketing assets: ads, creatives, landing pages, email, push, SMS, dashboards, sheets and decks.",
+      "category": "marketing",
+      "tags": [
+        "ai-slop",
+        "copywriting",
+        "growth-marketing",
+        "humanize",
+        "marketing-qa"
+      ]
+    },
     {
       "name": "cliplens",
       "source": "./",
       "description": "Video links to verified transcripts, growth analysis, citable quotes and Hook/Body/CTA options.",
       "category": "marketing",
-      "tags": ["video", "transcripts", "growth-marketing", "content-repurposing", "quotes"]
+      "tags": [
+        "video",
+        "transcripts",
+        "growth-marketing",
+        "content-repurposing",
+        "quotes"
+      ]
+    },
+    {
+      "name": "next-dollar",
+      "source": {
+        "source": "github",
+        "repo": "sproutsfyi/next-dollar"
+      },
+      "description": "Free ad budget allocation and marketing mix modeling (MMM): where your next marketing dollar should go across Meta, Google, TikTok, GA4, Shopify and Stripe exports, ranked by incremental profit.",
+      "category": "marketing",
+      "tags": [
+        "budget-allocation",
+        "marketing-mix-modeling",
+        "incrementality",
+        "paid-media",
+        "small-business",
+        "roas",
+        "meta-ads",
+        "google-ads"
+      ]
     }
   ]
 }
